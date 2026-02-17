@@ -1,0 +1,8 @@
+🧩 Features in This Version
+
+✅ Recursively loads all documents (PDF, DOCX, TXT)
+✅ Builds vector embeddings with Chroma
+✅ Adds source citations (filename + page)
+✅ Maintains persistent memory across chat turns
+✅ Runs in a Streamlit UI
+✅ Uses LangChain + LangGraph workflow
